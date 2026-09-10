@@ -82,8 +82,8 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 0.000263 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 2.63 seconds.
+#> Chain 1: Gradient evaluation took 5.5e-05 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.55 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -100,15 +100,15 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.396 seconds (Warm-up)
-#> Chain 1:                0.33 seconds (Sampling)
-#> Chain 1:                0.726 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.785 seconds (Warm-up)
+#> Chain 1:                0.599 seconds (Sampling)
+#> Chain 1:                1.384 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 2.4e-05 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.24 seconds.
+#> Chain 2: Gradient evaluation took 4.3e-05 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.43 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -125,15 +125,15 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.38 seconds (Warm-up)
-#> Chain 2:                0.356 seconds (Sampling)
-#> Chain 2:                0.736 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.779 seconds (Warm-up)
+#> Chain 2:                0.772 seconds (Sampling)
+#> Chain 2:                1.551 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 2.4e-05 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.24 seconds.
+#> Chain 3: Gradient evaluation took 4.5e-05 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.45 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -150,15 +150,15 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 0.409 seconds (Warm-up)
-#> Chain 3:                0.52 seconds (Sampling)
-#> Chain 3:                0.929 seconds (Total)
+#> Chain 3:  Elapsed Time: 0.686 seconds (Warm-up)
+#> Chain 3:                0.602 seconds (Sampling)
+#> Chain 3:                1.288 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 2.3e-05 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.23 seconds.
+#> Chain 4: Gradient evaluation took 4.1e-05 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.41 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -175,10 +175,13 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 0.406 seconds (Warm-up)
-#> Chain 4:                0.324 seconds (Sampling)
-#> Chain 4:                0.73 seconds (Total)
+#> Chain 4:  Elapsed Time: 0.727 seconds (Warm-up)
+#> Chain 4:                0.652 seconds (Sampling)
+#> Chain 4:                1.379 seconds (Total)
 #> Chain 4: 
+#> Warning: The largest R-hat is 1.05, indicating chains have not mixed.
+#> Running the chains for more iterations may help. See
+#> https://mc-stan.org/misc/warnings.html#r-hat
 #> Warning: Bulk Effective Samples Size (ESS) is too low, indicating posterior means and medians may be unreliable.
 #> Running the chains for more iterations may help. See
 #> https://mc-stan.org/misc/warnings.html#bulk-ess
@@ -186,6 +189,7 @@ fit <- brm(y | trials(size) ~ x1 + x2, data = dat,
 #> Running the chains for more iterations may help. See
 #> https://mc-stan.org/misc/warnings.html#tail-ess
 summary(fit)
+#> Warning: Inference for the model posterior has not converged (some Rhats are > 1.05). Be careful when analysing the results! We recommend running more iterations or setting stronger priors.
 #>  Family: binomial 
 #>   Links: mu = logit 
 #> Formula: y | trials(size) ~ x1 + x2 
@@ -196,14 +200,14 @@ summary(fit)
 #> 
 #> Correlation Structures:
 #>       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> car       0.96      0.06     0.80     1.00 1.02      258      322
-#> sdcar     0.45      0.10     0.28     0.67 1.02      336      565
+#> car       0.96      0.05     0.81     1.00 1.02      227      358
+#> sdcar     0.46      0.10     0.30     0.66 1.01      388      938
 #> 
 #> Regression Coefficients:
 #>           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> Intercept    -0.43      0.23    -0.84     0.10 1.04       79       87
-#> x1            0.97      0.05     0.88     1.06 1.00     1820     2323
-#> x2            1.01      0.05     0.92     1.11 1.00     1684     2296
+#> Intercept    -0.42      0.20    -0.78     0.07 1.05       74       36
+#> x1            0.97      0.05     0.88     1.06 1.00     2180     2465
+#> x2            1.01      0.05     0.92     1.11 1.00     1711     2468
 #> 
 #> Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
 #> and Tail_ESS are effective sample size measures, and Rhat is the potential

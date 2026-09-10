@@ -50,8 +50,8 @@ fit <- brm(count ~ zAge + zBase * Trt + (1+Trt|visit),
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 4.7e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.47 seconds.
+#> Chain 1: Gradient evaluation took 4.3e-05 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.43 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -68,15 +68,15 @@ fit <- brm(count ~ zAge + zBase * Trt + (1+Trt|visit),
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.376 seconds (Warm-up)
-#> Chain 1:                0.227 seconds (Sampling)
-#> Chain 1:                0.603 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.668 seconds (Warm-up)
+#> Chain 1:                0.587 seconds (Sampling)
+#> Chain 1:                1.255 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 1.9e-05 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.19 seconds.
+#> Chain 2: Gradient evaluation took 3.8e-05 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.38 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -93,20 +93,23 @@ fit <- brm(count ~ zAge + zBase * Trt + (1+Trt|visit),
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.32 seconds (Warm-up)
-#> Chain 2:                0.179 seconds (Sampling)
-#> Chain 2:                0.499 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.654 seconds (Warm-up)
+#> Chain 2:                0.398 seconds (Sampling)
+#> Chain 2:                1.052 seconds (Total)
 #> Chain 2: 
-#> Warning: There were 14 divergent transitions after warmup. See
+#> Warning: There were 7 divergent transitions after warmup. See
 #> https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
 #> to find out why this is a problem and how to eliminate them.
 #> Warning: Examine the pairs() plot to diagnose sampling problems
+#> Warning: Tail Effective Samples Size (ESS) is too low, indicating posterior variances and tail quantiles may be unreliable.
+#> Running the chains for more iterations may help. See
+#> https://mc-stan.org/misc/warnings.html#tail-ess
 vcov(fit)
-#>              Intercept        zAge       zBase        Trt1  zBase:Trt1
-#> Intercept   1.15032828 -0.04942021 -0.01158160 -0.80612017  0.01497913
-#> zAge       -0.04942021  0.28527683 -0.01574603  0.12128221  0.11267743
-#> zBase      -0.01158160 -0.01574603  0.54910225  0.05211377 -0.53902232
-#> Trt1       -0.80612017  0.12128221  0.05211377  2.23626581  0.01782143
-#> zBase:Trt1  0.01497913  0.11267743 -0.53902232  0.01782143  0.99071009
+#>              Intercept         zAge       zBase         Trt1  zBase:Trt1
+#> Intercept   0.93935805 -0.011653242 -0.02894459 -0.536356833  0.03132944
+#> zAge       -0.01165324  0.259764792 -0.03222474  0.005324015  0.13069852
+#> zBase      -0.02894459 -0.032224743  0.61246274 -0.039686536 -0.64777809
+#> Trt1       -0.53635683  0.005324015 -0.03968654  1.914384150  0.04634288
+#> zBase:Trt1  0.03132944  0.130698518 -0.64777809  0.046342881  1.18649881
 # }
 ```

@@ -38,6 +38,23 @@
 
 #### Bug Fixes
 
+- Stop rounding `posterior_predict` output to integers for discrete
+  models unless `output` is `"random"`, which collapsed probabilities
+  and densities to 0 or 1. Thanks to Ahmed Eldeeb.
+  ([\#1923](https://github.com/paul-buerkner/brms/issues/1923))
+- Include the lower bound in `posterior_predict` outputs
+  `"probability"`, `"pit"`, `"density"` and `"quantile"` for truncated
+  discrete models, matching the other post-processing methods. Thanks to
+  Ahmed Eldeeb.
+  ([\#1923](https://github.com/paul-buerkner/brms/issues/1923))
+- Include the lower bound when computing `posterior_epred` for truncated
+  discrete models, matching the generated Stan code and `log_lik`.
+  Thanks to Ahmed Eldeeb.
+  ([\#1923](https://github.com/paul-buerkner/brms/issues/1923))
+- Normalize truncated `log_lik` by `P(lb <= Y <= ub)` for integer
+  responses, matching the generated Stan code, so that `loo` and `waic`
+  agree with the model that was fitted. Thanks to Ahmed Eldeeb.
+  ([\#1903](https://github.com/paul-buerkner/brms/issues/1903))
 - Improve the numerical stability of `log_lik` for truncated and
   interval-censored models, which previously returned `Inf` or `NaN`
   whenever both bounds fell far into the same tail. Families whose CDF
@@ -50,6 +67,16 @@
 - Align the R functions `log1m_exp()` and `log_diff_exp()` with their
   definitions in Stan.
   ([\#1899](https://github.com/paul-buerkner/brms/issues/1899))
+- Cox models now place the knots of the baseline hazard based on the
+  event times only instead of both event and censoring times. Models
+  fitted with brms 2.23.1 or earlier keep using their original knots in
+  post-processing. Thanks to Sebastian Weber.
+  ([\#1898](https://github.com/paul-buerkner/brms/issues/1898))
+- The basis of the baseline hazard of Cox models is now stored with the
+  response instead of with the predictor terms. As a result, `log_lik`,
+  `loo` and `kfold` applied to new data reuse the knots chosen at
+  fitting time also for non-linear formulas. Thanks to Sebastian Weber.
+  ([\#1898](https://github.com/paul-buerkner/brms/issues/1898))
 - [`kfold_predict()`](https://paulbuerkner.com/brms/reference/kfold_predict.md)
   supports now families whose predictions are not draws x observations
   matrices (e.g. categorical models).

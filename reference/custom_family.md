@@ -195,8 +195,8 @@ fit <- brm(y | vint(ntrials) ~ z, data = dat,
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 7.4e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.74 seconds.
+#> Chain 1: Gradient evaluation took 0.000134 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 1.34 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -213,15 +213,15 @@ fit <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.341 seconds (Warm-up)
-#> Chain 1:                0.308 seconds (Sampling)
-#> Chain 1:                0.649 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.701 seconds (Warm-up)
+#> Chain 1:                0.717 seconds (Sampling)
+#> Chain 1:                1.418 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 7.2e-05 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.72 seconds.
+#> Chain 2: Gradient evaluation took 0.000128 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 1.28 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -238,15 +238,15 @@ fit <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.342 seconds (Warm-up)
-#> Chain 2:                0.332 seconds (Sampling)
-#> Chain 2:                0.674 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.691 seconds (Warm-up)
+#> Chain 2:                0.568 seconds (Sampling)
+#> Chain 2:                1.259 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 6.3e-05 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.63 seconds.
+#> Chain 3: Gradient evaluation took 0.000117 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 1.17 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -263,15 +263,15 @@ fit <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 0.337 seconds (Warm-up)
-#> Chain 3:                0.31 seconds (Sampling)
-#> Chain 3:                0.647 seconds (Total)
+#> Chain 3:  Elapsed Time: 0.673 seconds (Warm-up)
+#> Chain 3:                0.56 seconds (Sampling)
+#> Chain 3:                1.233 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 7.1e-05 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.71 seconds.
+#> Chain 4: Gradient evaluation took 0.000125 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 1.25 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -288,9 +288,9 @@ fit <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 0.334 seconds (Warm-up)
-#> Chain 4:                0.306 seconds (Sampling)
-#> Chain 4:                0.64 seconds (Total)
+#> Chain 4:  Elapsed Time: 0.692 seconds (Warm-up)
+#> Chain 4:                0.71 seconds (Sampling)
+#> Chain 4:                1.402 seconds (Total)
 #> Chain 4: 
 summary(fit)
 #>  Family: beta_binomial2 
@@ -302,12 +302,12 @@ summary(fit)
 #> 
 #> Regression Coefficients:
 #>           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> Intercept     1.01      0.11     0.80     1.22 1.00     3326     2971
-#> z             1.36      0.53     0.35     2.40 1.00     3788     2926
+#> Intercept     1.01      0.11     0.80     1.21 1.00     3395     2743
+#> z             1.36      0.54     0.32     2.41 1.00     4285     2937
 #> 
 #> Further Distributional Parameters:
 #>     Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> phi     0.80      0.11     0.61     1.04 1.00     3669     3103
+#> phi     0.80      0.11     0.62     1.03 1.00     2888     3270
 #> 
 #> Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
 #> and Tail_ESS are effective sample size measures, and Rhat is the potential
@@ -339,8 +339,8 @@ fit_vec <- brm(y | vint(ntrials) ~ z, data = dat,
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 8e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.8 seconds.
+#> Chain 1: Gradient evaluation took 0.000127 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 1.27 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -357,15 +357,15 @@ fit_vec <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.269 seconds (Warm-up)
-#> Chain 1:                0.231 seconds (Sampling)
-#> Chain 1:                0.5 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.5 seconds (Warm-up)
+#> Chain 1:                0.489 seconds (Sampling)
+#> Chain 1:                0.989 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 6e-05 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.6 seconds.
+#> Chain 2: Gradient evaluation took 0.000103 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 1.03 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -382,15 +382,15 @@ fit_vec <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.272 seconds (Warm-up)
-#> Chain 2:                0.281 seconds (Sampling)
-#> Chain 2:                0.553 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.504 seconds (Warm-up)
+#> Chain 2:                0.413 seconds (Sampling)
+#> Chain 2:                0.917 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 5.6e-05 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.56 seconds.
+#> Chain 3: Gradient evaluation took 0.000104 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 1.04 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -407,15 +407,15 @@ fit_vec <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 0.27 seconds (Warm-up)
-#> Chain 3:                0.282 seconds (Sampling)
-#> Chain 3:                0.552 seconds (Total)
+#> Chain 3:  Elapsed Time: 0.503 seconds (Warm-up)
+#> Chain 3:                0.523 seconds (Sampling)
+#> Chain 3:                1.026 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 6.5e-05 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.65 seconds.
+#> Chain 4: Gradient evaluation took 0.00011 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 1.1 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -432,9 +432,9 @@ fit_vec <- brm(y | vint(ntrials) ~ z, data = dat,
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 0.271 seconds (Warm-up)
-#> Chain 4:                0.263 seconds (Sampling)
-#> Chain 4:                0.534 seconds (Total)
+#> Chain 4:  Elapsed Time: 0.493 seconds (Warm-up)
+#> Chain 4:                0.509 seconds (Sampling)
+#> Chain 4:                1.002 seconds (Total)
 #> Chain 4: 
 summary(fit_vec)
 #>  Family: beta_binomial2 
@@ -446,12 +446,12 @@ summary(fit_vec)
 #> 
 #> Regression Coefficients:
 #>           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> Intercept     1.01      0.11     0.80     1.21 1.00     3426     3160
-#> z             1.38      0.53     0.37     2.43 1.00     3309     2470
+#> Intercept     1.01      0.11     0.81     1.22 1.00     2819     2539
+#> z             1.38      0.52     0.40     2.42 1.00     3765     2976
 #> 
 #> Further Distributional Parameters:
 #>     Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> phi     0.80      0.11     0.61     1.05 1.00     3353     2920
+#> phi     0.80      0.11     0.61     1.03 1.00     3160     3221
 #> 
 #> Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
 #> and Tail_ESS are effective sample size measures, and Rhat is the potential

@@ -63,8 +63,8 @@ fit <- brm(x ~ ar(p = 2), data = LakeHuron)
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 2.2e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.22 seconds.
+#> Chain 1: Gradient evaluation took 0.00014 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 1.4 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -81,15 +81,15 @@ fit <- brm(x ~ ar(p = 2), data = LakeHuron)
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.554 seconds (Warm-up)
-#> Chain 1:                0.111 seconds (Sampling)
-#> Chain 1:                0.665 seconds (Total)
+#> Chain 1:  Elapsed Time: 1.001 seconds (Warm-up)
+#> Chain 1:                0.204 seconds (Sampling)
+#> Chain 1:                1.205 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 1.5e-05 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.15 seconds.
+#> Chain 2: Gradient evaluation took 2e-05 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.2 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -106,15 +106,15 @@ fit <- brm(x ~ ar(p = 2), data = LakeHuron)
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.993 seconds (Warm-up)
-#> Chain 2:                0.103 seconds (Sampling)
-#> Chain 2:                1.096 seconds (Total)
+#> Chain 2:  Elapsed Time: 1.804 seconds (Warm-up)
+#> Chain 2:                0.19 seconds (Sampling)
+#> Chain 2:                1.994 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 1.3e-05 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.13 seconds.
+#> Chain 3: Gradient evaluation took 1.9e-05 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.19 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -131,15 +131,15 @@ fit <- brm(x ~ ar(p = 2), data = LakeHuron)
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 0.559 seconds (Warm-up)
-#> Chain 3:                0.115 seconds (Sampling)
-#> Chain 3:                0.674 seconds (Total)
+#> Chain 3:  Elapsed Time: 1.01 seconds (Warm-up)
+#> Chain 3:                0.208 seconds (Sampling)
+#> Chain 3:                1.218 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 1.2e-05 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.12 seconds.
+#> Chain 4: Gradient evaluation took 2e-05 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.2 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -156,9 +156,9 @@ fit <- brm(x ~ ar(p = 2), data = LakeHuron)
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 0.506 seconds (Warm-up)
-#> Chain 4:                0.113 seconds (Sampling)
-#> Chain 4:                0.619 seconds (Total)
+#> Chain 4:  Elapsed Time: 0.893 seconds (Warm-up)
+#> Chain 4:                0.2 seconds (Sampling)
+#> Chain 4:                1.093 seconds (Total)
 #> Chain 4: 
 summary(fit)
 #>  Family: gaussian 

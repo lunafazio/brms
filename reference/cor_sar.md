@@ -67,27 +67,32 @@ fit2 <- brm(CRIME ~ INC + HOVAL, data = COL.OLD,
 #> Compiling Stan program...
 #> Start sampling
 summary(fit2)
-#> .07 1.00     1438     1268
+#> 0.96      0.38    -1.70    -0.25 1.00     1322     1508
+#> HOVAL        -0.30      0.09    -0.49    -0.11 1.00     1320     1360
+#> 
+#> Further Distributional Parameters:
+#>       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
+#> sigma    10.37      1.13     8.46    12.78 1.00     1645     1131
 #> 
 #> Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
 #> and Tail_ESS are effective sample size measures, and Rhat is the potential
 #> scale reduction factor on split chains (at convergence, Rhat = 1).
-#>  1600 / 2000 [ 80%]  (Sampling)
-#> Chain 2: Iteration: 1600 / 2000 [ 80%]  (Sampling)
-#> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
+#> n: 1600 / 2000 [ 80%]  (Sampling)
+#> Chain 1: Iteration: 1600 / 2000 [ 80%]  (Sampling)
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
-#> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
-#> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.202 seconds (Warm-up)
-#> Chain 1:                0.145 seconds (Sampling)
-#> Chain 1:                0.347 seconds (Total)
-#> Chain 1: 
+#> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.199 seconds (Warm-up)
-#> Chain 2:                0.135 seconds (Sampling)
-#> Chain 2:                0.334 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.409 seconds (Warm-up)
+#> Chain 2:                0.294 seconds (Sampling)
+#> Chain 2:                0.703 seconds (Total)
 #> Chain 2: 
+#> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
+#> Chain 1: 
+#> Chain 1:  Elapsed Time: 0.424 seconds (Warm-up)
+#> Chain 1:                0.32 seconds (Sampling)
+#> Chain 1:                0.744 seconds (Total)
+#> Chain 1: 
 plot(fit2)
 
 # }
